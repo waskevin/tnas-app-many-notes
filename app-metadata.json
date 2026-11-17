@@ -1,0 +1,13 @@
+{
+  "name": "Many Notes",
+  "source": "https://github.com/brufdev/many-notes",
+  "docker_image": "brufdev/many-notes:0.18",
+  "version": "0.18",
+  "repository": "https://github.com/waskevin/tnas-app-many-notes",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Many Notes container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
