@@ -4,3 +4,17 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      APP_URL: http://10.18.8.154:15434
+    volumes:
+      - database:/var/www/html/database/sqlite
+      - logs:/var/www/html/storage/logs
+      - private:/var/www/html/storage/app/private
+      - typesense:/var/www/html/typesense
+    ports:
+      - "15434:8080"
+
+volumes:
+  database:
+  logs:
+  private:
+  typesense:
