@@ -4,7 +4,7 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
-      APP_URL: http://10.18.8.154:15434
+      APP_URL: ${APP_URL:?set_public_many_notes_url}
     volumes:
       - database:/var/www/html/database/sqlite
       - logs:/var/www/html/storage/logs
