@@ -45,7 +45,6 @@ docker run -d --name many-notes --restart unless-stopped -e TZ=Asia/Shanghai bru
 - 上游：https://github.com/brufdev/many-notes
 - 镜像：https://hub.docker.com/r/brufdev/many-notes
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
